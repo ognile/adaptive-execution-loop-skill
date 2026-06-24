@@ -1,0 +1,4 @@
+interface:
+  display_name: "Adaptive Execution Loop"
+  short_description: "Keep uncertain execution focused in one task.md"
+  default_prompt: "Use $adaptive-execution-loop to define a north star, checkable success criteria, constraints, and outcome-quality learnings in one compact task.md."
